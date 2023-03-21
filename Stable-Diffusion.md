@@ -41,3 +41,17 @@ Tried the following so far:
 
 ```sudo apt install nvidia-cuda-toolkit```
 
+<img width="628" alt="image" src="https://user-images.githubusercontent.com/1544448/226665130-cb16dfc9-bdae-4a2e-89a7-809b38014738.png">
+
+* Ok that didn't work, it auto installed 10.1.243
+<img width="323" alt="image" src="https://user-images.githubusercontent.com/1544448/226667061-c75ed4be-cf9c-49ae-aefa-6e16e2f41a70.png">
+
+* I need 11.7 for sd webui I think... [cuda toolkit archive](https://developer.nvidia.com/cuda-toolkit-archive)
+
+```sh
+wget https://developer.download.nvidia.com/compute/cuda/11.7.0/local_installers/cuda_11.7.0_515.43.04_linux.run
+sudo sh cuda_11.7.0_515.43.04_linux.run
+```
+
+
+
