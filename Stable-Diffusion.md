@@ -75,7 +75,13 @@ share=True,
 
 * Let's use the model on the m.2 drive:
 ```
-ln -s /mnt/nvme1n1/Models/stable-diffusion-v1-5/v1-5-pruned-emaonly.ckpt ~/code/sd/stable-diffusion-webui/models/Stable-diffusion/v1-5-pruned-emaonly.ckpt
+ln -s /mnt/nvme1n1/Models/stable-diffusion-v1-5/v1-5-pruned-emaonly.ckpt ~/code/sd/stable-diffusion-webui/models/Stable-diffusion/v1-5-pruned-emaonly.safetensors
 ```
 
+* Def runs faster! Let's try sd 2.1
 
+```sh
+cd /mnt/nvme1n1/Models
+git clone https://huggingface.co/webui/stable-diffusion-2-1
+ln -s /mnt/nvme1n1/Models/stable-diffusion-2-1/v2-1_768-ema-pruned.safetensors ~/code/sd/stable-diffusion-webui/models/Stable-diffusion/
+```
