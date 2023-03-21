@@ -36,3 +36,8 @@ Tried the following so far:
 ```nvcc --version```
 
 <img width="539" alt="image" src="https://user-images.githubusercontent.com/1544448/226663742-15c9a128-5df5-4216-8a3e-00a2ab3011a0.png">
+
+* Should probably install the Nvidia drivers and cuda toolkit, but want to be able to install multiple versions... maybe a container would be better for this part? Let's just install the default toolkit first and see what happens: 
+
+```sudo apt install nvidia-cuda-toolkit```
+
