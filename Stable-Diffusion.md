@@ -62,6 +62,20 @@ sudo sh cuda_11.7.0_515.43.04_linux.run
 * Success! Pass the first hurdle:
 <img width="534" alt="image" src="https://user-images.githubusercontent.com/1544448/226672317-67492d00-7ef5-4af1-b9a5-a92ed2bb59a2.png">
 
+* Webui.sh auto downloads the 1.5 model though... I wanted to use the one on my m.2 drive.... need to fix that:
+<img width="639" alt="image" src="https://user-images.githubusercontent.com/1544448/226673019-6f856b23-41dc-4398-9c35-280f918fc542.png">
 
+* Want to access this from external, so change line 255 in webui.py to 
+```py
+share=True,
+```
+
+* Works!
+<img width="1234" alt="image" src="https://user-images.githubusercontent.com/1544448/226713382-69f78a29-51e5-4737-a4c2-c107531fc548.png">
+
+* Let's use the model on the m.2 drive:
+```
+ln -s /mnt/nvme1n1/Models/stable-diffusion-v1-5/v1-5-pruned-emaonly.ckpt ~/code/sd/stable-diffusion-webui/models/Stable-diffusion/v1-5-pruned-emaonly.ckpt
+```
 
 
