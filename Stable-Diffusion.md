@@ -53,5 +53,15 @@ wget https://developer.download.nvidia.com/compute/cuda/11.7.0/local_installers/
 sudo sh cuda_11.7.0_515.43.04_linux.run
 ```
 
+<img width="571" alt="image" src="https://user-images.githubusercontent.com/1544448/226670744-bf166edf-f8b1-4cae-a68a-eda4ff24267e.png">
+<img width="644" alt="image" src="https://user-images.githubusercontent.com/1544448/226671166-3ae50022-7905-4c33-b274-32634f2425ee.png">
+
+* Looks better: 
+<img width="643" alt="image" src="https://user-images.githubusercontent.com/1544448/226672029-e05b13b8-a7b3-4adc-98c6-7666ded8c1f3.png">
+
+* Success! Pass the first hurdle:
+<img width="534" alt="image" src="https://user-images.githubusercontent.com/1544448/226672317-67492d00-7ef5-4af1-b9a5-a92ed2bb59a2.png">
+
+
 
 
