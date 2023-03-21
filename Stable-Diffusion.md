@@ -9,4 +9,17 @@ Tried the following so far:
 
 ```python3.10 -m venv venv```
 
-* Get same error
+* Get same error. Can't even import torch
+* Activate the venv
+
+```source venv/bin/activate```
+
+* Install requirements file
+
+```python3.10 -m pip install -r requirements.txt ```
+
+* Can import torch now, but is_available() still returns false:
+
+<img width="526" alt="image" src="https://user-images.githubusercontent.com/1544448/226658398-17dc0749-0c13-4345-9458-c2efbcde87cc.png">
+
+* 
