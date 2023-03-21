@@ -9,4 +9,4 @@ Tried the following so far:
 
 ```python3.10 -m venv venv```
 
-*
+* Get same error
